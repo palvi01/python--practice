@@ -30,7 +30,7 @@ else:
 
 
 
-print("palvi \n")
+print("palvi \n" *5)
 
 
 
